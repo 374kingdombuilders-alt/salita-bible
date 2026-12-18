@@ -1,0 +1,26 @@
+{
+  "name": "salita-bible",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Salita - a Bible app with many translations and sermon notes",
+  "scripts": {
+    "serve": "npx --yes http-server www -p 8080 -c-1",
+    "android:sync": "cap sync android",
+    "postinstall": "node scripts/copy-vendor.mjs",
+    "icons": "python scripts/make_icons.py && npx capacitor-assets generate --android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
